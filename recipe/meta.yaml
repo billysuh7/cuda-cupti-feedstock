@@ -1,6 +1,6 @@
 {% set name = "cuda-cupti" %}
-{% set version = "13.5.25" %}
-{% set lib_version = "2026.4.0" %}
+{% set version = "13.5.76" %}
+{% set lib_version = "2026.4.1" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
 {% set platform = "linux-ppc64le" %}  # [ppc64le]
@@ -14,10 +14,10 @@
 {% set target_name = "arm64" %}  # [win and arm64]
 {% set extension = "tar.xz" %}  # [not win]
 {% set extension = "zip" %}  # [win]
-{% set sha256 = "a2a197edf12ec2761314eaaca85f927f6b0f42f709bfbce6203b992edf9f8d0a" %}  # [linux64]
-{% set sha256 = "a2af4d1b864a80969e1f589b27491617c701584684e2f7a478be0ca719ec04f6" %}  # [aarch64]
-{% set sha256 = "afee8b3a13d6d009a042e3b9addef0675c433199fd299e78db1cdd5aaf5b8c62" %}  # [win64]
-{% set sha256 = "cc0981c6f22839c20e2edfccb58eee39c792c0f6c84178f3a2be1b2853ad2c18" %}  # [win and arm64]
+{% set sha256 = "3687e304bc656c7e0217caa3fa4cefd2c7f8ad11cb37132f7419ecbadba56baa" %}  # [linux64]
+{% set sha256 = "a666212fcbcaaed5e1b5e6b35b3bd811f56697dfb48c561ce1e6b736a03b3a3b" %}  # [aarch64]
+{% set sha256 = "0dfacffb56eb44a316f9ca30c78a7d018806e19f356f8f4940ba867cb586eea8" %}  # [win64]
+{% set sha256 = "e2142609fe7be4f36e749d6ea478eb7e67758dc43f59671498f5f6c304b2e8dd" %}  # [win and arm64]
 
 package:
   name: {{ name|lower }}-split
